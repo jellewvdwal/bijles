@@ -3,14 +3,38 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jellewvdwal.github.io/bijles/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/"/>
   </url>
   <url>
     <loc>https://jellewvdwal.github.io/bijles/en/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/"/>
+  </url>
+  <url>
+    <loc>https://jellewvdwal.github.io/bijles/wiskunde/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/wiskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/maths/"/>
+  </url>
+  <url>
+    <loc>https://jellewvdwal.github.io/bijles/en/maths/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/wiskunde/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/maths/"/>
+  </url>
+  <url>
+    <loc>https://jellewvdwal.github.io/bijles/nt2/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/nt2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/dutch/"/>
+  </url>
+  <url>
+    <loc>https://jellewvdwal.github.io/bijles/en/dutch/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/nt2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/dutch/"/>
   </url>
 </urlset>
