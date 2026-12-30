@@ -30,11 +30,20 @@
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/nt2/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/dutch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jellewvdwal.github.io/bijles/es/"/>
   </url>
   <url>
     <loc>https://jellewvdwal.github.io/bijles/en/dutch/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/nt2/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/dutch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jellewvdwal.github.io/bijles/es/"/>
+  </url>
+  <url>
+    <loc>https://jellewvdwal.github.io/bijles/es/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://jellewvdwal.github.io/bijles/nt2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jellewvdwal.github.io/bijles/en/dutch/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jellewvdwal.github.io/bijles/es/"/>
   </url>
 </urlset>
